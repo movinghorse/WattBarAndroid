@@ -1,0 +1,50 @@
+CHANGELOG.md
+  s_1d65269fb5e985::t_66a464749d37e1 1-7
+.github/workflows/check.yml
+  s_1d65269fb5e985::t_66a464749d37e1 1-21
+README.en.md
+  s_1d65269fb5e985::t_66a464749d37e1 1-36
+.gitignore
+  s_1d65269fb5e985::t_d32d8c9317feb8 8-16
+  s_1d65269fb5e985::t_995aa3a6741ec4 5-7
+  s_1d65269fb5e985::t_d3e53bbf222397 17
+  s_1d65269fb5e985::t_699e0f60d9cdd6 1-4
+LICENSE
+  s_1d65269fb5e985::t_66a464749d37e1 1-21
+CONTRIBUTING.md
+  s_1d65269fb5e985::t_66a464749d37e1 1-11
+README.md
+  s_1d65269fb5e985::t_d32d8c9317feb8 1-36
+SECURITY.md
+  s_1d65269fb5e985::t_66a464749d37e1 1-5
+app/build.gradle
+  s_1d65269fb5e985::t_ac2ce3ef2715d1 1-21
+app/src/main/AndroidManifest.xml
+  s_1d65269fb5e985::t_bfc26c526c1209 1-11
+app/src/main/res/values/styles.xml
+  s_1d65269fb5e985::t_5d57cb62444ee9 1-10
+gradle.properties
+  s_1d65269fb5e985::t_8386556145c15c 1
+gradlew
+  s_1d65269fb5e985::t_a76e2f3ffb954d 1-252
+gradlew.bat
+  s_1d65269fb5e985::t_72fbec6c1ecc7f 1-94
+settings.gradle
+  s_1d65269fb5e985::t_be9e21a488b078 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cc6ff64d92264867b181c60eabc839ac21a3c6ae",
+  "prompts": {},
+  "sessions": {
+    "s_1d65269fb5e985": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f69e5-e855-7d02-9eb6-e11acca81c3d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "movinghorse <movinghorse@hotmail.com>"
+    }
+  }
+}

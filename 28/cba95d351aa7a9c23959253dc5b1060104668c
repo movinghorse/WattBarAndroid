@@ -1,0 +1,19 @@
+.github/workflows/check.yml
+  s_1d65269fb5e985::t_270eafbd195117 18-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "28cba95d351aa7a9c23959253dc5b1060104668c",
+  "prompts": {},
+  "sessions": {
+    "s_1d65269fb5e985": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f69e5-e855-7d02-9eb6-e11acca81c3d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "movinghorse <movinghorse@hotmail.com>"
+    }
+  }
+}
